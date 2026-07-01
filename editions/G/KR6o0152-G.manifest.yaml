@@ -1,0 +1,154 @@
+canonical_identifier: bkk:krp/KR6o0152/G/v1
+canonical_location: https://kanripo.org/bkk/KR6o0152/G/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋量論
+  identifiers:
+    krp: KR6o0152
+    cbeta: G150n2551
+    cbeta_old_id: G150n2551
+    authorityid: CA0008668
+    json_key: G2551
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G150/G150n2551.xml
+    old_id: G150n2551
+  edition:
+    short: G
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0152_000-G.yaml, hash: 'sha256:3e62cd613eb65b47bf11932fbc3865b38ecec4ff138a87650a0d3d3f2e97a422'}
+  - {seq: 1, filename: KR6o0152_001-G.yaml, hash: 'sha256:df39faaa463323803029dfcfe4613eb6d847bbc8bd28b5ebb4cec53994083a9b'}
+  - {seq: 2, filename: KR6o0152_002-G.yaml, hash: 'sha256:4113234ea0fa75d635da98285dc082d8084aefd13361ab979dcbaf93121c9a55'}
+  - {seq: 3, filename: KR6o0152_003-G.yaml, hash: 'sha256:84a23aab92e857de8a392f02b1725100276f4255edd6198b319ed63fad5da2ae'}
+  - {seq: 4, filename: KR6o0152_004-G.yaml, hash: 'sha256:03168a0df15f18bf6db584bf8293622b6b1b8f84c06d2cb4fb367ff89b752ac0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6o0152_000-G.markers.yaml, hash: 'sha256:86f78a06c3294c94c8fa41be17a53e48ef64c5e2363ab84d74feab0c5e1d746b'}
+  - {seq: 1, role: markers, filename: assets/KR6o0152_001-G.markers.yaml, hash: 'sha256:bb432e2505fef00e5c309bb91e3be9f1989e5ddad32a1ac1d9b6f14953c9e2db'}
+  - {seq: 2, role: markers, filename: assets/KR6o0152_002-G.markers.yaml, hash: 'sha256:65f189f085a7e2241832698f3974ab72c6246fc69e8aebc6126a12e8334ed2ac'}
+  - {seq: 3, role: markers, filename: assets/KR6o0152_003-G.markers.yaml, hash: 'sha256:2d6c5201ad991f4a333765843301e8bd345f9873decd7dd2e9b7a2945c8a467a'}
+  - {seq: 4, role: markers, filename: assets/KR6o0152_004-G.markers.yaml, hash: 'sha256:a43d2a407318f44e9a4bb2d0e6848ffc252d51ba63d2edb0d87cd77bbbcb56ae'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0152_G_001-juan-start
+    span:
+    - body
+    - 0
+    - 7081
+  label: 釋量論卷一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0152_G_001-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 自義比量品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0152_G_002-juan-start
+    span:
+    - body
+    - 0
+    - 6043
+  label: 釋量論卷二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0152_G_002-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 成量品第二（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0152_G_002-mulu-2
+    span:
+    - body
+    - 2752
+    - 2752
+  label: 成量品第二（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0152_G_003-juan-start
+    span:
+    - body
+    - 0
+    - 11204
+  label: 釋量論卷三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0152_G_003-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 現量品第三（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0152_G_003-mulu-2
+    span:
+    - body
+    - 3267
+    - 3267
+  label: 現量品第三（中）
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0152_G_003-mulu-3
+    span:
+    - body
+    - 7154
+    - 7154
+  label: 現量品第三（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0152_G_004-juan-start
+    span:
+    - body
+    - 0
+    - 6110
+  label: 釋量論卷四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0152_G_004-mulu-1
+    span:
+    - body
+    - 12
+    - 12
+  label: 他義品第四（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0152_G_004-mulu-2
+    span:
+    - body
+    - 2782
+    - 2782
+  label: 他義品第四（下）
+  type: mulu
+  level: 1
+hash: sha256:d9ebaadc7c1d465990734b17c677b478450b69284d186a8bf4655e73de9ed2ef
